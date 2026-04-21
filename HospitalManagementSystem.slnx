@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HospitalManagementSystem.Console/HospitalManagementSystem.Console.csproj" Id="42ec5aaa-0d49-4da2-a786-13069183ee30" />
+  <Project Path="SharedProject.cs/SharedProject.cs.csproj" Id="b841e1ba-c565-42af-8ed7-f0a5da3cd2b1" />
+</Solution>

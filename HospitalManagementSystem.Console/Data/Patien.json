@@ -1,0 +1,34 @@
+[
+  {
+    "$type": "InternalPatient",
+    "DischargedDate": "2026-04-21T11:44:38.4760509+03:00",
+    "DisCharged": true,
+    "Name": "Adnan",
+    "Address": "Damas",
+    "DateOfBirth": "2007-01-01T00:00:00",
+    "Treatments": null,
+    "Type": 0,
+    "Id": 1
+  },
+  {
+    "$type": "InternalPatient",
+    "DischargedDate": "0001-01-01T00:00:00",
+    "DisCharged": false,
+    "Name": "Khaled",
+    "Address": "doma",
+    "DateOfBirth": "2004-07-07T00:00:00",
+    "Treatments": null,
+    "Type": 0,
+    "Id": 2
+  },
+  {
+    "$type": "ExternalPatient",
+    "Admission": true,
+    "Name": "shdfksdf",
+    "Address": "sdfsdf",
+    "DateOfBirth": "2005-02-07T00:00:00",
+    "Treatments": null,
+    "Type": 1,
+    "Id": 3
+  }
+]

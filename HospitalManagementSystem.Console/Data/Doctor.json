@@ -1,0 +1,13 @@
+[
+  {
+    "$type": "CertifiedDoctor",
+    "DateOfEmployment": "2026-04-18T12:04:01.5795643+03:00",
+    "BaseSalary": 5600,
+    "Name": "\u0628\u0633\u064A",
+    "Address": "fsdsdf",
+    "DateOfBarth": "2003-02-05T00:00:00",
+    "Type": 2,
+    "Treatments": null,
+    "Id": 1
+  }
+]
